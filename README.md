@@ -128,8 +128,6 @@ connectatel-analisis-usuarios/
 └── .gitignore
 ```
 
-*La estructura puede ajustarse a los nombres y carpetas definitivos de tu proyecto.*
-
 ## 9. Instalación y reproducción del análisis
 
 ### Requisitos previos
@@ -143,7 +141,7 @@ connectatel-analisis-usuarios/
 Clonar el repositorio:
 
 ```bash
-git clone https://github.com/TU-USUARIO/connectatel-analisis-usuarios.git
+git clone https://github.com/Valarukop11/connectatel-analisis-usuarios.git
 ```
 
 Ingresar a la carpeta:
@@ -165,8 +163,6 @@ jupyter notebook
 ```
 
 Abrir el notebook ubicado en la carpeta `notebooks/` y ejecutar las celdas en orden.
-
-**Importante:** los archivos CSV deben estar disponibles en la ruta esperada por el notebook para que el análisis pueda ejecutarse correctamente.
 
 ## 10. Autor
 
